@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/green_light">
+
+    <TextView
+        android:text="FarmConnect"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="@color/green_dark"
+        android:layout_marginBottom="48dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnFarmer"
+        style="@style/Widget.FarmConnect.Button"
+        android:text="Login as Farmer"
+        android:backgroundTint="@color/green_primary"
+        android:layout_marginBottom="16dp"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnBuyer"
+        style="@style/Widget.FarmConnect.Button"
+        android:text="Login as Buyer"
+        android:backgroundTint="@color/green_primary"
+        android:layout_marginBottom="16dp"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnAdmin"
+        style="@style/Widget.FarmConnect.Button"
+        android:text="Login as Admin"
+        android:backgroundTint="@color/brown_primary"/>
+</LinearLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Leave only the default Night mode theme info -->
+    <style name="Theme.FarmConnect" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- We do NOT put any colors here to avoid duplicates -->
+    </style>
+
+</resources>

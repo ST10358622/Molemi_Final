@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- door -->
+    <path
+        android:fillColor="#8D6E63"
+        android:pathData="M4,3 h12 v18 H4 z"/>
+    <!-- small leaf -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M16,11 c1.5,-2 3.5,-2 4,0 c-1,1 -2.5,2 -4,2 z"/>
+    <!-- arrow -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,12 l-3,3 v-2 H9 v-2 h8 v-2 z"/>
+</vector>

@@ -1,0 +1,8 @@
+<resources>
+    <!-- Existing strings -->
+    <string name="app_name">FarmConnect</string>
+
+    <!-- For DrawerToggle -->
+    <string name="open">Open Navigation</string>
+    <string name="close">Close Navigation</string>
+</resources>

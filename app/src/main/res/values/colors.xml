@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+    <!-- App Theme -->
+    <resources>
+        <!-- Farm Theme Colors -->
+        <color name="vegGreen">#4CAF50</color>
+        <color name="vegDarkGreen">#2E7D32</color>
+        <color name="green_700">#388E3C</color>
+
+        <!-- Other colors you already have -->
+        <color name="green_light">#C8E6C9</color>
+        <color name="green_primary">#4CAF50</color>
+        <color name="green_dark">#2E7D32</color>
+        <color name="brown_light">#D7CCC8</color>
+        <color name="brown_primary">#8D6E63</color>
+        <color name="brown_dark">#5D4037</color>
+        <color name="yellow_sun">#FFEB3B</color>
+        <color name="orange_fruit">#FF9800</color>
+        <color name="white">#FFFFFF</color>
+        <color name="black">#000000</color>
+        <color name="gray_light">#F5F5F5</color>
+        <color name="gray_medium">#BDBDBD</color>
+    </resources>
+
+

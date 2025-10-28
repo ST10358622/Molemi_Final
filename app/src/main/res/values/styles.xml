@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+       <!-- Custom Button Style -->
+    <style name="Widget.FarmConnect.Button" parent="Widget.MaterialComponents.Button">
+        <!-- Using backgroundTint is preferred for Material Components Button -->
+        <item name="android:backgroundTint">@color/vegGreen</item>
+        <!-- Reverted to standard Android white to fix the error -->
+        <item name="android:textColor">@android:color/white</item>
+        <item name="cornerRadius">8dp</item>
+        <item name="android:padding">10dp</item>
+    </style>
+
+    <!-- Toolbar Style -->
+    <style name="Widget.FarmConnect.Toolbar" parent="Widget.MaterialComponents.Toolbar">
+        <!-- These items correctly reference colors defined in colors.xml (the Canvas) -->
+        <item name="android:background">@color/vegGreen</item>
+        <!-- Reverted to standard Android white to fix the error -->
+        <item name="titleTextColor">@android:color/white</item>
+    </style>
+
+</resources>
